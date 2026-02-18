@@ -1,0 +1,35 @@
+{
+  "name": "@softcery/mcp-homerun",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./plugin": "./dist/plugin.js"
+  },
+  "scripts": {
+    "dev": "tsx watch --env-file=.env src/index.ts",
+    "build": "vite build",
+    "test": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "lint": "pnpm lint:tsc && pnpm lint:oxlint && pnpm lint:knip",
+    "lint:tsc": "tsc --noEmit",
+    "lint:oxlint": "oxlint src/",
+    "lint:knip": "knip"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "fastify": "^5.7.2",
+    "mammoth": "^1.11.0",
+    "pdf-parse": "^2.4.5",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^25.0.10",
+    "@vitest/coverage-v8": "^4.0.18",
+    "knip": "^5.82.1",
+    "oxlint": "^1.42.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.3.5",
+    "vitest": "^4.0.18"
+  }
+}
